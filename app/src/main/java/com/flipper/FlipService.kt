@@ -617,7 +617,7 @@ class FlipService : Service() {
         private const val CHANNEL_ID = "flip"
         private const val NOTIFICATION_ID = 1
         private const val TICK_INTERVAL_MS = 300L
-        private const val WRITE_DEBOUNCE_MS = 2000L
+        private const val WRITE_DEBOUNCE_MS = 500L
         private const val ENGAGE_RETRY_MS = 3000L
         private const val REASSERT_MS = 1500L
         private const val WATCHDOG_INTERVAL_MS = 15L * 60 * 1000
